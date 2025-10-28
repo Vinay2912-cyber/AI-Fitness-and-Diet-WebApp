@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recommendation - AI Fitness</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="hero">
+    <div class="card result-card">
+      <h2>Personalized Plan</h2>
+      <p class="muted">You wrote: <strong>{{ user_text }}</strong></p>
+
+      <div class="meta">
+        <div><strong>Detected Tone:</strong> {{ result.tone }}</div>
+        <div><strong>Matched Keyword:</strong> {{ result.matched_keyword }}</div>
+      </div>
+
+      <hr />
+
+      <div class="plan">
+        <div class="plan-item">
+          <h3>🏋️ Recommended Workout</h3>
+          <p>{{ result.workout }}</p>
+        </div>
+
+        <div class="plan-item">
+          <h3>🥗 Recommended Diet</h3>
+          <p>{{ result.diet }}</p>
+        </div>
+
+        <div class="plan-item">
+          <h3>💡 Tip</h3>
+          <p>{{ result.note }}</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <a href="/" class="btn-secondary">Try Again</a>
+        <a href="#" onclick="window.print()" class="btn-primary">Print / Save</a>
+      </div>
+
+      <footer class="foot">
+        <small>AI Fitness • Simple NLP-backed recommendations</small>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
